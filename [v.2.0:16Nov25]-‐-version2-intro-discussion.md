@@ -2,7 +2,7 @@
 
 Date: 16/11/2025
 
-Time: 1600pm - 
+Time: 16:00 p.m - 17:00 p.m.
 
 Discussion:
 - making design improvements
